@@ -4,13 +4,13 @@
 
 LLM Atlas 汇总 Arena、Epoch AI 和 LiveBench 的公开评测，帮助你比较不同模型的推理、编程、智能体、文档处理和多模态能力。每个分项都可以回看原始成绩和来源。
 
-**2026-12-25 13:51 北京时间**　｜　主榜 33 个模型　｜　开放权重榜 36 个模型　｜　方法 v3.1
+**2026-12-25 15:40 北京时间**　｜　主榜 35 个模型　｜　开放权重榜 37 个模型　｜　方法 v3.1
 
 ## 本期榜单
 
 [![LLM Atlas 本期榜单](./leaderboard.png)](https://otakulin.github.io/LLM-Atlas/)
 
-[查看高清图片（最多前 50 名）](./leaderboard.png)　·　[下载全量 CSV](https://otakulin.github.io/LLM-Atlas/downloads/2026-12-25-310f28549557.csv)　·　[历次更新](https://otakulin.github.io/LLM-Atlas/updates/)
+[查看高清图片（最多前 50 名）](./leaderboard.png)　·　[下载全量 CSV](https://otakulin.github.io/LLM-Atlas/downloads/2026-12-25-372d4278eddd.csv)　·　[历次更新](https://otakulin.github.io/LLM-Atlas/updates/)
 
 ## 怎么读榜
 
