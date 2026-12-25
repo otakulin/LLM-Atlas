@@ -1,0 +1,7019 @@
+{
+  "aliases": [
+    {
+      "evidence_url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+      "model_id": "openai-gpt-6-2-astra",
+      "raw_id": "gpt-6.2-astra",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:OpenAI",
+      "until": null
+    },
+    {
+      "evidence_url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+      "model_id": "openai-gpt-6-2-sol",
+      "raw_id": "gpt-6.2-sol",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:OpenAI",
+      "until": null
+    },
+    {
+      "evidence_url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+      "model_id": "openai-gpt-6-1-terra",
+      "raw_id": "gpt-6.1-terra",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:OpenAI",
+      "until": null
+    },
+    {
+      "evidence_url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "model_id": "openai-gpt-6-luna",
+      "raw_id": "gpt-6-luna",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:OpenAI",
+      "until": null
+    },
+    {
+      "evidence_url": "https://developers.openai.com/api/docs/models/gpt-oss-20b",
+      "model_id": "openai-gpt-oss-20b",
+      "raw_id": "gpt-oss-20b",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:OpenAI",
+      "until": null
+    },
+    {
+      "evidence_url": "https://developers.openai.com/api/docs/models/gpt-oss-20b",
+      "model_id": "openai-gpt-oss-20b",
+      "raw_id": "openai/gpt-oss-20b",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:OpenAI",
+      "until": null
+    },
+    {
+      "evidence_url": "https://developers.openai.com/api/docs/models/gpt-oss-120b",
+      "model_id": "openai-gpt-oss-120b",
+      "raw_id": "gpt-oss-120b",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:OpenAI",
+      "until": null
+    },
+    {
+      "evidence_url": "https://developers.openai.com/api/docs/models/gpt-oss-120b",
+      "model_id": "openai-gpt-oss-120b",
+      "raw_id": "openai/gpt-oss-120b",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:OpenAI",
+      "until": null
+    },
+    {
+      "evidence_url": "https://platform.claude.com/docs/en/models/overview",
+      "model_id": "anthropic-claude-fable-5-2",
+      "raw_id": "claude-fable-5-2",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Anthropic",
+      "until": null
+    },
+    {
+      "evidence_url": "https://platform.claude.com/docs/en/models/overview",
+      "model_id": "anthropic-claude-opus-5-5",
+      "raw_id": "claude-opus-5-5",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Anthropic",
+      "until": null
+    },
+    {
+      "evidence_url": "https://platform.claude.com/docs/en/models/overview",
+      "model_id": "anthropic-claude-sonnet-5-5",
+      "raw_id": "claude-sonnet-5-5",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Anthropic",
+      "until": null
+    },
+    {
+      "evidence_url": "https://platform.claude.com/docs/en/models/overview",
+      "model_id": "anthropic-claude-haiku-5-5",
+      "raw_id": "claude-haiku-5-5",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Anthropic",
+      "until": null
+    },
+    {
+      "evidence_url": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+      "model_id": "google-gemini-4-carbon",
+      "raw_id": "gemini-4-carbon",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://aistudio.google.com/docs/models/gemini-4-neon",
+      "model_id": "google-gemini-4-neon",
+      "raw_id": "gemini-4-neon",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
+      "model_id": "google-gemini-4-hydrogen",
+      "raw_id": "gemini-4-hydrogen",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://aistudio.google.com/docs/models/gemini-4-argon",
+      "model_id": "google-gemini-4-argon",
+      "raw_id": "gemini-4-argon",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://aistudio.google.com/docs/models/gemini-3.8-flash",
+      "model_id": "google-gemini-3-8-flash",
+      "raw_id": "gemini-3.8-flash",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://aistudio.google.com/docs/models/gemini-3.5-flash-lite",
+      "model_id": "google-gemini-3-5-flash-lite",
+      "raw_id": "gemini-3.5-flash-lite",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/google/gemma-4-E2B-it",
+      "model_id": "google-gemma-4-e2b-it",
+      "raw_id": "gemma-4-E2B-it",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/google/gemma-4-E2B-it",
+      "model_id": "google-gemma-4-e2b-it",
+      "raw_id": "google/gemma-4-E2B-it",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/google/gemma-4-E4B-it",
+      "model_id": "google-gemma-4-e4b-it",
+      "raw_id": "gemma-4-E4B-it",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/google/gemma-4-E4B-it",
+      "model_id": "google-gemma-4-e4b-it",
+      "raw_id": "google/gemma-4-E4B-it",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/google/gemma-4-12B-it",
+      "model_id": "google-gemma-4-12b-it",
+      "raw_id": "gemma-4-12B-it",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/google/gemma-4-12B-it",
+      "model_id": "google-gemma-4-12b-it",
+      "raw_id": "google/gemma-4-12B-it",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/google/gemma-4-26B-A4B-it",
+      "model_id": "google-gemma-4-26b-a4b-it",
+      "raw_id": "gemma-4-26B-A4B-it",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/google/gemma-4-26B-A4B-it",
+      "model_id": "google-gemma-4-26b-a4b-it",
+      "raw_id": "google/gemma-4-26B-A4B-it",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/google/gemma-4-31B-it",
+      "model_id": "google-gemma-4-31b-it",
+      "raw_id": "gemma-4-31B-it",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/google/gemma-4-31B-it",
+      "model_id": "google-gemma-4-31b-it",
+      "raw_id": "google/gemma-4-31B-it",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Google",
+      "until": null
+    },
+    {
+      "evidence_url": "https://ai.meta.com/llama",
+      "model_id": "meta-muse-spark-1-3",
+      "raw_id": "Muse Spark 1.3",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Meta",
+      "until": null
+    },
+    {
+      "evidence_url": "https://ai.meta.com/research/publications/muse-glimmer-30b-an-on-device-agentic-model",
+      "model_id": "meta-muse-glimmer-30b",
+      "raw_id": "Muse Glimmer 30B",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Meta",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+      "model_id": "meta-llama-4-maverick-17b-128e-instruct",
+      "raw_id": "Llama-4-Maverick-17B-128E-Instruct",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Meta",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+      "model_id": "meta-llama-4-maverick-17b-128e-instruct",
+      "raw_id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Meta",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct",
+      "model_id": "meta-llama-4-scout-17b-16e-instruct",
+      "raw_id": "Llama-4-Scout-17B-16E-Instruct",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Meta",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct",
+      "model_id": "meta-llama-4-scout-17b-16e-instruct",
+      "raw_id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Meta",
+      "until": null
+    },
+    {
+      "evidence_url": "https://docs.mistral.ai/models/mistral-large-4-0",
+      "model_id": "mistral-mistral-large-4-0",
+      "raw_id": "mistral-large-4-0",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Mistral",
+      "until": null
+    },
+    {
+      "evidence_url": "https://docs.mistral.ai/models/mistral-small-4",
+      "model_id": "mistral-mistral-small-2603",
+      "raw_id": "mistral-small-2603",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Mistral",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512",
+      "model_id": "mistral-ministral-3-3b-instruct-2512",
+      "raw_id": "Ministral-3-3B-Instruct-2512",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Mistral",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512",
+      "model_id": "mistral-ministral-3-3b-instruct-2512",
+      "raw_id": "mistralai/Ministral-3-3B-Instruct-2512",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Mistral",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512",
+      "model_id": "mistral-ministral-3-3b-reasoning-2512",
+      "raw_id": "Ministral-3-3B-Reasoning-2512",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Mistral",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512",
+      "model_id": "mistral-ministral-3-3b-reasoning-2512",
+      "raw_id": "mistralai/Ministral-3-3B-Reasoning-2512",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Mistral",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+      "model_id": "mistral-ministral-3-8b-instruct-2512",
+      "raw_id": "Ministral-3-8B-Instruct-2512",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Mistral",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+      "model_id": "mistral-ministral-3-8b-instruct-2512",
+      "raw_id": "mistralai/Ministral-3-8B-Instruct-2512",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Mistral",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512",
+      "model_id": "mistral-ministral-3-8b-reasoning-2512",
+      "raw_id": "Ministral-3-8B-Reasoning-2512",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Mistral",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512",
+      "model_id": "mistral-ministral-3-8b-reasoning-2512",
+      "raw_id": "mistralai/Ministral-3-8B-Reasoning-2512",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Mistral",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512",
+      "model_id": "mistral-ministral-3-14b-instruct-2512",
+      "raw_id": "Ministral-3-14B-Instruct-2512",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Mistral",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512",
+      "model_id": "mistral-ministral-3-14b-instruct-2512",
+      "raw_id": "mistralai/Ministral-3-14B-Instruct-2512",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Mistral",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/mistralai/Ministral-3-14B-Reasoning-2512",
+      "model_id": "mistral-ministral-3-14b-reasoning-2512",
+      "raw_id": "Ministral-3-14B-Reasoning-2512",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Mistral",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/mistralai/Ministral-3-14B-Reasoning-2512",
+      "model_id": "mistral-ministral-3-14b-reasoning-2512",
+      "raw_id": "mistralai/Ministral-3-14B-Reasoning-2512",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:Mistral",
+      "until": null
+    },
+    {
+      "evidence_url": "https://docs.x.ai/developers/models/grok-4.7",
+      "model_id": "xai-grok-4-7",
+      "raw_id": "grok-4.7",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:xAI",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "model_id": "deepseek-deepseek-v4-1-flash-1017",
+      "raw_id": "DeepSeek-V4.1-Flash-1017",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:DeepSeek",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "model_id": "deepseek-deepseek-v4-1-flash-1017",
+      "raw_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:DeepSeek",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813",
+      "model_id": "deepseek-deepseek-v4-pro-0813",
+      "raw_id": "DeepSeek-V4-Pro-0813",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:DeepSeek",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813",
+      "model_id": "deepseek-deepseek-v4-pro-0813",
+      "raw_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:DeepSeek",
+      "until": null
+    },
+    {
+      "evidence_url": "https://help.aliyun.com/zh/model-studio/qwen4-max",
+      "model_id": "qwen-qwen4-max",
+      "raw_id": "qwen4-max",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:阿里 Qwen",
+      "until": null
+    },
+    {
+      "evidence_url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "model_id": "qwen-qwen4-max-preview",
+      "raw_id": "qwen4-max-preview",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:阿里 Qwen",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "model_id": "qwen-qwen4-35b-a3b",
+      "raw_id": "Qwen4-35B-A3B",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:阿里 Qwen",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "model_id": "qwen-qwen4-35b-a3b",
+      "raw_id": "Qwen/Qwen4-35B-A3B",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:阿里 Qwen",
+      "until": null
+    },
+    {
+      "evidence_url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "model_id": "qwen-qwen3-8-max-2026-09-02",
+      "raw_id": "qwen3.8-max-2026-09-02",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:阿里 Qwen",
+      "until": null
+    },
+    {
+      "evidence_url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "model_id": "qwen-qwen3-8-flash",
+      "raw_id": "qwen3.8-flash",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:阿里 Qwen",
+      "until": null
+    },
+    {
+      "evidence_url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "model_id": "qwen-qwen3-7-plus-2026-05-26",
+      "raw_id": "qwen3.7-plus-2026-05-26",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:阿里 Qwen",
+      "until": null
+    },
+    {
+      "evidence_url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "model_id": "qwen-qwen3-7-flash-2026-07-15",
+      "raw_id": "qwen3.7-flash-2026-07-15",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:阿里 Qwen",
+      "until": null
+    },
+    {
+      "evidence_url": "https://docs.volcengine.com/docs/ark/model-list?lang=en",
+      "model_id": "bytedance-doubao-seed-2-1-pro-260915",
+      "raw_id": "doubao-seed-2-1-pro-260915",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:字节豆包",
+      "until": null
+    },
+    {
+      "evidence_url": "https://docs.volcengine.com/docs/ark/model-list?lang=en",
+      "model_id": "bytedance-doubao-seed-2-1-lite-260915",
+      "raw_id": "doubao-seed-2-1-lite-260915",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:字节豆包",
+      "until": null
+    },
+    {
+      "evidence_url": "https://docs.volcengine.com/docs/ark/model-list?lang=en",
+      "model_id": "bytedance-doubao-seed-2-1-turbo-260628",
+      "raw_id": "doubao-seed-2-1-turbo-260628",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:字节豆包",
+      "until": null
+    },
+    {
+      "evidence_url": "https://docs.volcengine.com/docs/ark/model-list?lang=en",
+      "model_id": "bytedance-doubao-seed-2-1-pro-260628",
+      "raw_id": "doubao-seed-2-1-pro-260628",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:字节豆包",
+      "until": null
+    },
+    {
+      "evidence_url": "https://docs.volcengine.com/docs/ark/model-list?lang=en",
+      "model_id": "bytedance-doubao-seed-2-0-lite-260428",
+      "raw_id": "doubao-seed-2-0-lite-260428",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:字节豆包",
+      "until": null
+    },
+    {
+      "evidence_url": "https://docs.volcengine.com/docs/ark/model-list?lang=en",
+      "model_id": "bytedance-doubao-seed-2-0-mini-260428",
+      "raw_id": "doubao-seed-2-0-mini-260428",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:字节豆包",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "model_id": "moonshot-kimi-k3-1-pro",
+      "raw_id": "Kimi-K3.1-Pro",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:月之暗面 Kimi",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "model_id": "moonshot-kimi-k3-1-pro",
+      "raw_id": "moonshotai/Kimi-K3.1-Pro",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:月之暗面 Kimi",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/moonshotai/Kimi-K3",
+      "model_id": "moonshot-kimi-k3",
+      "raw_id": "Kimi-K3",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:月之暗面 Kimi",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/moonshotai/Kimi-K3",
+      "model_id": "moonshot-kimi-k3",
+      "raw_id": "moonshotai/Kimi-K3",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:月之暗面 Kimi",
+      "until": null
+    },
+    {
+      "evidence_url": "https://z.ai/blog/glm-5.4",
+      "model_id": "zai-glm-5-4",
+      "raw_id": "GLM-5.4",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:智谱 GLM",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+      "model_id": "zai-glm-5-3-flash",
+      "raw_id": "GLM-5.3-Flash",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:智谱 GLM",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/zai-org/GLM-5.3",
+      "model_id": "zai-glm-5-3",
+      "raw_id": "GLM-5.3",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:智谱 GLM",
+      "until": null
+    },
+    {
+      "evidence_url": "https://code.minimax.io/tools/minimax-m4",
+      "model_id": "minimax-minimax-m4",
+      "raw_id": "MiniMax-M4",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:MiniMax",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+      "model_id": "minimax-minimax-m3-1-flash",
+      "raw_id": "MiniMax-M3.1-Flash",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:MiniMax",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+      "model_id": "minimax-minimax-m3-1-flash",
+      "raw_id": "MiniMaxAI/MiniMax-M3.1-Flash",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:MiniMax",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
+      "model_id": "minimax-minimax-m3",
+      "raw_id": "MiniMax-M3",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:MiniMax",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
+      "model_id": "minimax-minimax-m3",
+      "raw_id": "MiniMaxAI/MiniMax-M3",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:MiniMax",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7",
+      "model_id": "minimax-minimax-m2-7",
+      "raw_id": "MiniMax-M2.7",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:MiniMax",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7",
+      "model_id": "minimax-minimax-m2-7",
+      "raw_id": "MiniMaxAI/MiniMax-M2.7",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:MiniMax",
+      "until": null
+    },
+    {
+      "evidence_url": "https://cloud.baidu.com/product/qianfan_home/model_3.html",
+      "model_id": "baidu-ernie-5-5-flash-preview",
+      "raw_id": "ERNIE-5.5-Flash-Preview",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:百度文心",
+      "until": null
+    },
+    {
+      "evidence_url": "https://cloud.baidu.com/product/qianfan_home/model_3.html",
+      "model_id": "baidu-ernie-light-dt-1-0",
+      "raw_id": "ERNIE-Light-DT-1.0",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:百度文心",
+      "until": null
+    },
+    {
+      "evidence_url": "https://cloud.baidu.com/product/model.html",
+      "model_id": "baidu-ernie-5-1",
+      "raw_id": "ERNIE-5.1",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:百度文心",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/tencent/Hy4",
+      "model_id": "tencent-hy4",
+      "raw_id": "Hy4",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:腾讯混元",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/tencent/Hy4",
+      "model_id": "tencent-hy4",
+      "raw_id": "tencent/Hy4",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:腾讯混元",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/tencent/Hy4-flash",
+      "model_id": "tencent-hy4-flash",
+      "raw_id": "Hy4-flash",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:腾讯混元",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/tencent/Hy4-flash",
+      "model_id": "tencent-hy4-flash",
+      "raw_id": "tencent/Hy4-flash",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:腾讯混元",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/tencent/Hy3",
+      "model_id": "tencent-hy3",
+      "raw_id": "Hy3",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:腾讯混元",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/tencent/Hy3",
+      "model_id": "tencent-hy3",
+      "raw_id": "tencent/Hy3",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:腾讯混元",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/tencent/Hy3-preview",
+      "model_id": "tencent-hy3-preview",
+      "raw_id": "Hy3-preview",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:腾讯混元",
+      "until": null
+    },
+    {
+      "evidence_url": "https://huggingface.co/tencent/Hy3-preview",
+      "model_id": "tencent-hy3-preview",
+      "raw_id": "tencent/Hy3-preview",
+      "review": "首版目录身份核对",
+      "since": "2026-12-04",
+      "source_id": "official:腾讯混元",
+      "until": null
+    }
+  ],
+  "changes": [
+    {
+      "model_id": "openai-gpt-6-2-astra",
+      "text": "GPT-6.2 Astra",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "openai-gpt-6-2-sol",
+      "text": "GPT-6.2 Sol",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "openai-gpt-6-1-terra",
+      "text": "GPT-6.1 Terra",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "openai-gpt-6-luna",
+      "text": "GPT-6 Luna",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "openai-gpt-oss-20b",
+      "text": "gpt-oss-20b",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "openai-gpt-oss-120b",
+      "text": "gpt-oss-120b",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "anthropic-claude-fable-5-2",
+      "text": "Claude Fable 5.2",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "anthropic-claude-opus-5-5",
+      "text": "Claude Opus 5.5",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "anthropic-claude-sonnet-5-5",
+      "text": "Claude Sonnet 5.5",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "anthropic-claude-haiku-5-5",
+      "text": "Claude Haiku 5.5",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "google-gemini-4-carbon",
+      "text": "Gemini 4 Carbon",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "google-gemini-4-neon",
+      "text": "Gemini 4 Neon",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "google-gemini-4-hydrogen",
+      "text": "Gemini 4 Hydrogen",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "google-gemini-4-argon",
+      "text": "Gemini 4 Argon",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "google-gemini-3-8-flash",
+      "text": "Gemini 3.8 Flash",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "google-gemini-3-5-flash-lite",
+      "text": "Gemini 3.5 Flash-Lite",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "google-gemma-4-e2b-it",
+      "text": "Gemma 4 E2B IT",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "google-gemma-4-e4b-it",
+      "text": "Gemma 4 E4B IT",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "google-gemma-4-12b-it",
+      "text": "Gemma 4 12B IT",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "google-gemma-4-26b-a4b-it",
+      "text": "Gemma 4 26B-A4B IT",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "google-gemma-4-31b-it",
+      "text": "Gemma 4 31B IT",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "meta-muse-spark-1-3",
+      "text": "Muse Spark 1.3",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "meta-muse-glimmer-30b",
+      "text": "Muse Glimmer 30B",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "meta-llama-4-maverick-17b-128e-instruct",
+      "text": "Llama 4 Maverick",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "meta-llama-4-scout-17b-16e-instruct",
+      "text": "Llama 4 Scout",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "mistral-mistral-large-4-0",
+      "text": "Mistral Large 4",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "mistral-mistral-small-2603",
+      "text": "Mistral Small 4",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "mistral-ministral-3-3b-instruct-2512",
+      "text": "Ministral 3 3B Instruct",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "mistral-ministral-3-3b-reasoning-2512",
+      "text": "Ministral 3 3B Reasoning",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "mistral-ministral-3-8b-instruct-2512",
+      "text": "Ministral 3 8B Instruct",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "mistral-ministral-3-8b-reasoning-2512",
+      "text": "Ministral 3 8B Reasoning",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "mistral-ministral-3-14b-instruct-2512",
+      "text": "Ministral 3 14B Instruct",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "mistral-ministral-3-14b-reasoning-2512",
+      "text": "Ministral 3 14B Reasoning",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "xai-grok-4-7",
+      "text": "Grok 4.7",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "deepseek-deepseek-v4-1-flash-1017",
+      "text": "DeepSeek V4.1-Flash · 1017",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "deepseek-deepseek-v4-pro-0813",
+      "text": "DeepSeek V4-Pro · 0813",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "qwen-qwen4-max",
+      "text": "Qwen4-Max",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "qwen-qwen4-max-preview",
+      "text": "Qwen4-Max Preview",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "qwen-qwen4-35b-a3b",
+      "text": "Qwen4-35B-A3B",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "qwen-qwen3-8-max-2026-09-02",
+      "text": "Qwen3.8-Max · 0902",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "qwen-qwen3-8-flash",
+      "text": "Qwen3.8-Flash",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "qwen-qwen3-7-plus-2026-05-26",
+      "text": "Qwen3.7-Plus · 0526",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "qwen-qwen3-7-flash-2026-07-15",
+      "text": "Qwen3.7-Flash · 0715",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "bytedance-doubao-seed-2-1-pro-260915",
+      "text": "Doubao Seed 2.1 Pro · 260915",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "bytedance-doubao-seed-2-1-lite-260915",
+      "text": "Doubao Seed 2.1 Lite · 260915",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "bytedance-doubao-seed-2-1-turbo-260628",
+      "text": "Doubao Seed 2.1 Turbo · 260628",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "bytedance-doubao-seed-2-1-pro-260628",
+      "text": "Doubao Seed 2.1 Pro · 260628",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "bytedance-doubao-seed-2-0-lite-260428",
+      "text": "Doubao Seed 2.0 Lite · 260428",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "bytedance-doubao-seed-2-0-mini-260428",
+      "text": "Doubao Seed 2.0 Mini · 260428",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "moonshot-kimi-k3-1-pro",
+      "text": "Kimi K3.1 Pro",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "moonshot-kimi-k3",
+      "text": "Kimi K3",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "zai-glm-5-4",
+      "text": "GLM-5.4",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "zai-glm-5-3-flash",
+      "text": "GLM-5.3-Flash",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "zai-glm-5-3",
+      "text": "GLM-5.3",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "minimax-minimax-m4",
+      "text": "MiniMax M4",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "minimax-minimax-m3-1-flash",
+      "text": "MiniMax M3.1 Flash",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "minimax-minimax-m3",
+      "text": "MiniMax M3",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "minimax-minimax-m2-7",
+      "text": "MiniMax M2.7",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "baidu-ernie-5-5-flash-preview",
+      "text": "ERNIE 5.5 Flash Preview",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "baidu-ernie-light-dt-1-0",
+      "text": "ERNIE Light DT 1.0",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "baidu-ernie-5-1",
+      "text": "ERNIE 5.1",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "tencent-hy4",
+      "text": "混元 Hy4",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "tencent-hy4-flash",
+      "text": "混元 Hy4-flash",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "tencent-hy3",
+      "text": "混元 Hy3",
+      "type": "新增模型"
+    },
+    {
+      "model_id": "tencent-hy3-preview",
+      "text": "混元 Hy3-preview",
+      "type": "新增模型"
+    }
+  ],
+  "commit": "4f9133780d026f56871a72a69bfa1ed008278718",
+  "cutoff": "2026-12-04",
+  "digest": "69ec771dee163fcf2cce9da500482c74ca238a1e12cb238e4e917f5bade337e8",
+  "eligible": 0,
+  "eligible_vendors": 0,
+  "expected": [
+    {
+      "model_id": "openai-gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "reason": null,
+      "vendor": "OpenAI"
+    },
+    {
+      "model_id": "openai-gpt-6-2-sol",
+      "name": "GPT-6.2 Sol",
+      "reason": null,
+      "vendor": "OpenAI"
+    },
+    {
+      "model_id": "openai-gpt-6-1-terra",
+      "name": "GPT-6.1 Terra",
+      "reason": null,
+      "vendor": "OpenAI"
+    },
+    {
+      "model_id": "openai-gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "reason": null,
+      "vendor": "OpenAI"
+    },
+    {
+      "model_id": "anthropic-claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "reason": null,
+      "vendor": "Anthropic"
+    },
+    {
+      "model_id": "anthropic-claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "reason": null,
+      "vendor": "Anthropic"
+    },
+    {
+      "model_id": "anthropic-claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5",
+      "reason": null,
+      "vendor": "Anthropic"
+    },
+    {
+      "model_id": "anthropic-claude-haiku-5-5",
+      "name": "Claude Haiku 5.5",
+      "reason": null,
+      "vendor": "Anthropic"
+    },
+    {
+      "model_id": "google-gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "reason": null,
+      "vendor": "Google"
+    },
+    {
+      "model_id": "google-gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "reason": null,
+      "vendor": "Google"
+    },
+    {
+      "model_id": "google-gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "reason": null,
+      "vendor": "Google"
+    },
+    {
+      "model_id": "google-gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "reason": null,
+      "vendor": "Google"
+    },
+    {
+      "model_id": "google-gemini-3-8-flash",
+      "name": "Gemini 3.8 Flash",
+      "reason": null,
+      "vendor": "Google"
+    },
+    {
+      "model_id": "google-gemini-3-5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "reason": null,
+      "vendor": "Google"
+    },
+    {
+      "model_id": "google-gemma-4-e2b-it",
+      "name": "Gemma 4 E2B IT",
+      "reason": null,
+      "vendor": "Google"
+    },
+    {
+      "model_id": "google-gemma-4-e4b-it",
+      "name": "Gemma 4 E4B IT",
+      "reason": null,
+      "vendor": "Google"
+    },
+    {
+      "model_id": "google-gemma-4-12b-it",
+      "name": "Gemma 4 12B IT",
+      "reason": null,
+      "vendor": "Google"
+    },
+    {
+      "model_id": "google-gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B-A4B IT",
+      "reason": null,
+      "vendor": "Google"
+    },
+    {
+      "model_id": "google-gemma-4-31b-it",
+      "name": "Gemma 4 31B IT",
+      "reason": null,
+      "vendor": "Google"
+    },
+    {
+      "model_id": "meta-muse-spark-1-3",
+      "name": "Muse Spark 1.3",
+      "reason": null,
+      "vendor": "Meta"
+    },
+    {
+      "model_id": "meta-muse-glimmer-30b",
+      "name": "Muse Glimmer 30B",
+      "reason": null,
+      "vendor": "Meta"
+    },
+    {
+      "model_id": "meta-llama-4-maverick-17b-128e-instruct",
+      "name": "Llama 4 Maverick",
+      "reason": null,
+      "vendor": "Meta"
+    },
+    {
+      "model_id": "meta-llama-4-scout-17b-16e-instruct",
+      "name": "Llama 4 Scout",
+      "reason": null,
+      "vendor": "Meta"
+    },
+    {
+      "model_id": "mistral-mistral-large-4-0",
+      "name": "Mistral Large 4",
+      "reason": null,
+      "vendor": "Mistral"
+    },
+    {
+      "model_id": "mistral-mistral-small-2603",
+      "name": "Mistral Small 4",
+      "reason": null,
+      "vendor": "Mistral"
+    },
+    {
+      "model_id": "mistral-ministral-3-3b-instruct-2512",
+      "name": "Ministral 3 3B Instruct",
+      "reason": null,
+      "vendor": "Mistral"
+    },
+    {
+      "model_id": "mistral-ministral-3-3b-reasoning-2512",
+      "name": "Ministral 3 3B Reasoning",
+      "reason": null,
+      "vendor": "Mistral"
+    },
+    {
+      "model_id": "mistral-ministral-3-8b-instruct-2512",
+      "name": "Ministral 3 8B Instruct",
+      "reason": null,
+      "vendor": "Mistral"
+    },
+    {
+      "model_id": "mistral-ministral-3-8b-reasoning-2512",
+      "name": "Ministral 3 8B Reasoning",
+      "reason": null,
+      "vendor": "Mistral"
+    },
+    {
+      "model_id": "mistral-ministral-3-14b-instruct-2512",
+      "name": "Ministral 3 14B Instruct",
+      "reason": null,
+      "vendor": "Mistral"
+    },
+    {
+      "model_id": "mistral-ministral-3-14b-reasoning-2512",
+      "name": "Ministral 3 14B Reasoning",
+      "reason": null,
+      "vendor": "Mistral"
+    },
+    {
+      "model_id": "xai-grok-4-7",
+      "name": "Grok 4.7",
+      "reason": null,
+      "vendor": "xAI"
+    },
+    {
+      "model_id": "deepseek-deepseek-v4-1-flash-1017",
+      "name": "DeepSeek V4.1-Flash · 1017",
+      "reason": null,
+      "vendor": "DeepSeek"
+    },
+    {
+      "model_id": "deepseek-deepseek-v4-pro-0813",
+      "name": "DeepSeek V4-Pro · 0813",
+      "reason": null,
+      "vendor": "DeepSeek"
+    },
+    {
+      "model_id": "qwen-qwen4-max",
+      "name": "Qwen4-Max",
+      "reason": null,
+      "vendor": "阿里 Qwen"
+    },
+    {
+      "model_id": "qwen-qwen4-35b-a3b",
+      "name": "Qwen4-35B-A3B",
+      "reason": null,
+      "vendor": "阿里 Qwen"
+    },
+    {
+      "model_id": "qwen-qwen3-8-max-2026-09-02",
+      "name": "Qwen3.8-Max · 0902",
+      "reason": null,
+      "vendor": "阿里 Qwen"
+    },
+    {
+      "model_id": "qwen-qwen3-8-flash",
+      "name": "Qwen3.8-Flash",
+      "reason": null,
+      "vendor": "阿里 Qwen"
+    },
+    {
+      "model_id": "qwen-qwen3-7-plus-2026-05-26",
+      "name": "Qwen3.7-Plus · 0526",
+      "reason": null,
+      "vendor": "阿里 Qwen"
+    },
+    {
+      "model_id": "qwen-qwen3-7-flash-2026-07-15",
+      "name": "Qwen3.7-Flash · 0715",
+      "reason": null,
+      "vendor": "阿里 Qwen"
+    },
+    {
+      "model_id": "bytedance-doubao-seed-2-1-pro-260915",
+      "name": "Doubao Seed 2.1 Pro · 260915",
+      "reason": null,
+      "vendor": "字节豆包"
+    },
+    {
+      "model_id": "bytedance-doubao-seed-2-1-lite-260915",
+      "name": "Doubao Seed 2.1 Lite · 260915",
+      "reason": null,
+      "vendor": "字节豆包"
+    },
+    {
+      "model_id": "bytedance-doubao-seed-2-1-turbo-260628",
+      "name": "Doubao Seed 2.1 Turbo · 260628",
+      "reason": null,
+      "vendor": "字节豆包"
+    },
+    {
+      "model_id": "bytedance-doubao-seed-2-1-pro-260628",
+      "name": "Doubao Seed 2.1 Pro · 260628",
+      "reason": null,
+      "vendor": "字节豆包"
+    },
+    {
+      "model_id": "bytedance-doubao-seed-2-0-lite-260428",
+      "name": "Doubao Seed 2.0 Lite · 260428",
+      "reason": null,
+      "vendor": "字节豆包"
+    },
+    {
+      "model_id": "bytedance-doubao-seed-2-0-mini-260428",
+      "name": "Doubao Seed 2.0 Mini · 260428",
+      "reason": null,
+      "vendor": "字节豆包"
+    },
+    {
+      "model_id": "moonshot-kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "reason": null,
+      "vendor": "月之暗面 Kimi"
+    },
+    {
+      "model_id": "moonshot-kimi-k3",
+      "name": "Kimi K3",
+      "reason": null,
+      "vendor": "月之暗面 Kimi"
+    },
+    {
+      "model_id": "zai-glm-5-4",
+      "name": "GLM-5.4",
+      "reason": null,
+      "vendor": "智谱 GLM"
+    },
+    {
+      "model_id": "zai-glm-5-3-flash",
+      "name": "GLM-5.3-Flash",
+      "reason": null,
+      "vendor": "智谱 GLM"
+    },
+    {
+      "model_id": "zai-glm-5-3",
+      "name": "GLM-5.3",
+      "reason": null,
+      "vendor": "智谱 GLM"
+    },
+    {
+      "model_id": "minimax-minimax-m4",
+      "name": "MiniMax M4",
+      "reason": null,
+      "vendor": "MiniMax"
+    },
+    {
+      "model_id": "minimax-minimax-m3-1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "reason": null,
+      "vendor": "MiniMax"
+    },
+    {
+      "model_id": "minimax-minimax-m3",
+      "name": "MiniMax M3",
+      "reason": null,
+      "vendor": "MiniMax"
+    },
+    {
+      "model_id": "minimax-minimax-m2-7",
+      "name": "MiniMax M2.7",
+      "reason": null,
+      "vendor": "MiniMax"
+    },
+    {
+      "model_id": "baidu-ernie-5-5-flash-preview",
+      "name": "ERNIE 5.5 Flash Preview",
+      "reason": null,
+      "vendor": "百度文心"
+    },
+    {
+      "model_id": "baidu-ernie-light-dt-1-0",
+      "name": "ERNIE Light DT 1.0",
+      "reason": null,
+      "vendor": "百度文心"
+    },
+    {
+      "model_id": "baidu-ernie-5-1",
+      "name": "ERNIE 5.1",
+      "reason": null,
+      "vendor": "百度文心"
+    },
+    {
+      "model_id": "tencent-hy4",
+      "name": "混元 Hy4",
+      "reason": null,
+      "vendor": "腾讯混元"
+    },
+    {
+      "model_id": "tencent-hy4-flash",
+      "name": "混元 Hy4-flash",
+      "reason": null,
+      "vendor": "腾讯混元"
+    },
+    {
+      "model_id": "tencent-hy3",
+      "name": "混元 Hy3",
+      "reason": null,
+      "vendor": "腾讯混元"
+    },
+    {
+      "model_id": "tencent-hy3-preview",
+      "name": "混元 Hy3-preview",
+      "reason": null,
+      "vendor": "腾讯混元"
+    },
+    {
+      "model_id": "openai-gpt-oss-20b",
+      "name": "gpt-oss-20b",
+      "reason": null,
+      "vendor": "OpenAI"
+    },
+    {
+      "model_id": "openai-gpt-oss-120b",
+      "name": "gpt-oss-120b",
+      "reason": null,
+      "vendor": "OpenAI"
+    },
+    {
+      "model_id": null,
+      "name": "文心 X1.1",
+      "reason": "官网确认型号，待核对当前服务的具体版本和维护状态。",
+      "source_url": "https://cloud.baidu.com/product/model.html",
+      "vendor": "百度文心"
+    },
+    {
+      "model_id": null,
+      "name": "Seed-Evolving",
+      "reason": "滚动 API 名称已再次升级，待确认变更时点与可冻结的版本标识。",
+      "source_url": "https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh",
+      "vendor": "字节豆包"
+    },
+    {
+      "model_id": null,
+      "name": "Kimi K3.1 Pro Highspeed",
+      "reason": "原厂确认高速服务与标准版表现相同，待核对其权重版本与运行打包是否一致。",
+      "source_url": "https://platform.kimi.com/",
+      "vendor": "月之暗面 Kimi"
+    }
+  ],
+  "generated_at": "2026-12-04T07:35:06+00:00",
+  "health": [
+    {
+      "checked_at": "2026-12-04T07:19:39+00:00",
+      "count": 589,
+      "error": null,
+      "id": "epoch",
+      "last_success": "2026-12-04T07:19:39+00:00",
+      "name": "Epoch AI",
+      "stale": false,
+      "status": "正常",
+      "url": "https://epoch.ai/benchmarks/use-this-data"
+    },
+    {
+      "checked_at": "2026-12-04T07:17:56+00:00",
+      "count": 597,
+      "error": null,
+      "id": "arena",
+      "last_success": "2026-12-04T07:17:56+00:00",
+      "name": "Arena",
+      "stale": false,
+      "status": "正常",
+      "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+    },
+    {
+      "checked_at": "2026-12-04T07:18:18+00:00",
+      "count": 332,
+      "error": null,
+      "id": "openrouter",
+      "last_success": "2026-12-04T07:18:18+00:00",
+      "name": "OpenRouter",
+      "stale": false,
+      "status": "正常",
+      "url": "https://openrouter.ai/models"
+    },
+    {
+      "checked_at": null,
+      "count": 0,
+      "error": null,
+      "id": "opencompass",
+      "last_success": null,
+      "name": "OpenCompass 司南",
+      "stale": false,
+      "status": "待审核",
+      "url": "https://rank.opencompass.org.cn/leaderboard-llm-v2"
+    },
+    {
+      "checked_at": null,
+      "count": 0,
+      "error": null,
+      "id": "artificial-analysis",
+      "last_success": null,
+      "name": "Artificial Analysis",
+      "stale": false,
+      "status": "待授权",
+      "url": "https://artificialanalysis.ai/data-api"
+    },
+    {
+      "checked_at": null,
+      "count": 0,
+      "error": null,
+      "id": "swe-pro",
+      "last_success": null,
+      "name": "SWE-bench Pro V2",
+      "stale": false,
+      "status": "待审核",
+      "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+    }
+  ],
+  "id": "2026-12-04-69ec771dee16",
+  "method": {
+    "dimensions": [
+      {
+        "id": "reason",
+        "name": "知识与复杂推理",
+        "weight": 25
+      },
+      {
+        "id": "code",
+        "name": "软件工程与代码",
+        "weight": 20
+      },
+      {
+        "id": "chinese",
+        "name": "中文任务",
+        "weight": 15
+      },
+      {
+        "id": "tools",
+        "name": "工具调用与任务执行",
+        "weight": 15
+      },
+      {
+        "id": "context",
+        "name": "长文档与事实依据",
+        "weight": 15
+      },
+      {
+        "id": "instruction",
+        "name": "指令遵循与开放式回答",
+        "weight": 10
+      }
+    ],
+    "release": {
+      "max_coverage_drop": 0.3,
+      "max_model_drop": 0.2,
+      "max_source_drop": 0.3,
+      "min_models": 10,
+      "min_vendors": 3
+    },
+    "slots": [
+      {
+        "anchors": null,
+        "benchmark": "GPQA Diamond",
+        "dimension": "reason",
+        "direction": 1,
+        "id": "science",
+        "name": "科学推理",
+        "priority": [],
+        "protocol": null,
+        "status": "candidate",
+        "unit": null,
+        "weight": 10
+      },
+      {
+        "anchors": null,
+        "benchmark": "FrontierMath",
+        "dimension": "reason",
+        "direction": 1,
+        "id": "math",
+        "name": "数学推理",
+        "priority": [],
+        "protocol": null,
+        "status": "candidate",
+        "unit": null,
+        "weight": 10
+      },
+      {
+        "anchors": null,
+        "benchmark": "MMLU-Pro",
+        "dimension": "reason",
+        "direction": 1,
+        "id": "understanding",
+        "name": "多学科理解",
+        "priority": [],
+        "protocol": null,
+        "status": "candidate",
+        "unit": null,
+        "weight": 5
+      },
+      {
+        "anchors": null,
+        "benchmark": "SWE-bench Pro V2",
+        "dimension": "code",
+        "direction": 1,
+        "id": "repo",
+        "name": "仓库任务",
+        "priority": [],
+        "protocol": null,
+        "status": "candidate",
+        "unit": null,
+        "weight": 12
+      },
+      {
+        "anchors": null,
+        "benchmark": "LiveCodeBench",
+        "dimension": "code",
+        "direction": 1,
+        "id": "algorithm",
+        "name": "算法编程",
+        "priority": [],
+        "protocol": null,
+        "status": "candidate",
+        "unit": null,
+        "weight": 8
+      },
+      {
+        "anchors": null,
+        "benchmark": "C-Eval",
+        "dimension": "chinese",
+        "direction": 1,
+        "id": "subject",
+        "name": "中文学科理解",
+        "priority": [],
+        "protocol": null,
+        "status": "candidate",
+        "unit": null,
+        "weight": 7.5
+      },
+      {
+        "anchors": null,
+        "benchmark": "中文业务任务",
+        "dimension": "chinese",
+        "direction": 1,
+        "id": "delivery",
+        "name": "中文复杂交付",
+        "priority": [],
+        "protocol": null,
+        "status": "candidate",
+        "unit": null,
+        "weight": 7.5
+      },
+      {
+        "anchors": null,
+        "benchmark": "BFCL",
+        "dimension": "tools",
+        "direction": 1,
+        "id": "function",
+        "name": "工具调用",
+        "priority": [],
+        "protocol": null,
+        "status": "candidate",
+        "unit": null,
+        "weight": 7.5
+      },
+      {
+        "anchors": null,
+        "benchmark": "τ-bench",
+        "dimension": "tools",
+        "direction": 1,
+        "id": "workflow",
+        "name": "多步流程",
+        "priority": [],
+        "protocol": null,
+        "status": "candidate",
+        "unit": null,
+        "weight": 7.5
+      },
+      {
+        "anchors": null,
+        "benchmark": "RULER",
+        "dimension": "context",
+        "direction": 1,
+        "id": "long",
+        "name": "长上下文",
+        "priority": [],
+        "protocol": null,
+        "status": "candidate",
+        "unit": null,
+        "weight": 7.5
+      },
+      {
+        "anchors": null,
+        "benchmark": "FACTS Grounding",
+        "dimension": "context",
+        "direction": 1,
+        "id": "ground",
+        "name": "事实依据",
+        "priority": [],
+        "protocol": null,
+        "status": "candidate",
+        "unit": null,
+        "weight": 7.5
+      },
+      {
+        "anchors": null,
+        "benchmark": "IFEval",
+        "dimension": "instruction",
+        "direction": 1,
+        "id": "follow",
+        "name": "可验证指令",
+        "priority": [],
+        "protocol": null,
+        "status": "candidate",
+        "unit": null,
+        "weight": 7
+      },
+      {
+        "anchors": null,
+        "benchmark": "Arena Text",
+        "dimension": "instruction",
+        "direction": 1,
+        "id": "preference",
+        "name": "人类偏好",
+        "priority": [],
+        "protocol": null,
+        "status": "candidate",
+        "unit": null,
+        "weight": 3
+      }
+    ],
+    "version": "1.0"
+  },
+  "models": [
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "max",
+      "config_url": "https://developers.openai.com/api/docs/models/",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "/v1/responses",
+      "family": "GPT",
+      "id": "openai-gpt-6-2-astra",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "GPT-6.2 Astra",
+      "official_url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+      "open_weights": false,
+      "parameter": "reasoning.effort",
+      "preview_rank": null,
+      "pricing": {
+        "as_of": "2026-12-04",
+        "currency": "USD",
+        "input": 8,
+        "output": 40,
+        "scope": "标准 API、未缓存文本，输入不超过 272K tokens",
+        "source_url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+        "unit": "1M tokens"
+      },
+      "profile": {
+        "endpoint": "/v1/responses",
+        "evidence_url": "https://developers.openai.com/api/docs/models/",
+        "id": "openai-gpt-6-2-astra-p1",
+        "model_id": "openai-gpt-6-2-astra",
+        "parameter": "reasoning.effort",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "max"
+      },
+      "profile_note": "pro / standard 属独立执行模式，评测须另行锁定。",
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-11-17",
+      "score": null,
+      "stage": "stable",
+      "vendor": "OpenAI",
+      "version": "gpt-6.2-astra",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "max",
+      "config_url": "https://developers.openai.com/api/docs/models/",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "/v1/responses",
+      "family": "GPT",
+      "id": "openai-gpt-6-2-sol",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "GPT-6.2 Sol",
+      "official_url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+      "open_weights": false,
+      "parameter": "reasoning.effort",
+      "preview_rank": null,
+      "pricing": {
+        "as_of": "2026-12-04",
+        "currency": "USD",
+        "input": 2,
+        "output": 10,
+        "scope": "标准 API、未缓存文本，输入不超过 272K tokens",
+        "source_url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+        "unit": "1M tokens"
+      },
+      "profile": {
+        "endpoint": "/v1/responses",
+        "evidence_url": "https://developers.openai.com/api/docs/models/",
+        "id": "openai-gpt-6-2-sol-p1",
+        "model_id": "openai-gpt-6-2-sol",
+        "parameter": "reasoning.effort",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "max"
+      },
+      "profile_note": "pro / standard 属独立执行模式，评测须另行锁定。",
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-11-17",
+      "score": null,
+      "stage": "stable",
+      "vendor": "OpenAI",
+      "version": "gpt-6.2-sol",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "max",
+      "config_url": "https://developers.openai.com/api/docs/models/",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "/v1/responses",
+      "family": "GPT",
+      "id": "openai-gpt-6-1-terra",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "GPT-6.1 Terra",
+      "official_url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+      "open_weights": false,
+      "parameter": "reasoning.effort",
+      "preview_rank": null,
+      "pricing": {
+        "as_of": "2026-12-04",
+        "currency": "USD",
+        "input": 1,
+        "output": 5,
+        "scope": "标准 API、未缓存文本，输入不超过 272K tokens",
+        "source_url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+        "unit": "1M tokens"
+      },
+      "profile": {
+        "endpoint": "/v1/responses",
+        "evidence_url": "https://developers.openai.com/api/docs/models/",
+        "id": "openai-gpt-6-1-terra-p1",
+        "model_id": "openai-gpt-6-1-terra",
+        "parameter": "reasoning.effort",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "max"
+      },
+      "profile_note": "pro / standard 属独立执行模式，评测须另行锁定。",
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-10-26",
+      "score": null,
+      "stage": "stable",
+      "vendor": "OpenAI",
+      "version": "gpt-6.1-terra",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "max",
+      "config_url": "https://developers.openai.com/api/docs/models/",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "/v1/responses",
+      "family": "GPT",
+      "id": "openai-gpt-6-luna",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "GPT-6 Luna",
+      "official_url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "open_weights": false,
+      "parameter": "reasoning.effort",
+      "preview_rank": null,
+      "pricing": {
+        "as_of": "2026-12-04",
+        "currency": "USD",
+        "input": 0.1,
+        "output": 0.5,
+        "scope": "标准 API、未缓存文本，输入不超过 272K tokens",
+        "source_url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+        "unit": "1M tokens"
+      },
+      "profile": {
+        "endpoint": "/v1/responses",
+        "evidence_url": "https://developers.openai.com/api/docs/models/",
+        "id": "openai-gpt-6-luna-p1",
+        "model_id": "openai-gpt-6-luna",
+        "parameter": "reasoning.effort",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "max"
+      },
+      "profile_note": "pro / standard 属独立执行模式，评测须另行锁定。",
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-09-22",
+      "score": null,
+      "stage": "stable",
+      "vendor": "OpenAI",
+      "version": "gpt-6-luna",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "openai/gpt-oss-20b"
+      ],
+      "audit": [],
+      "config": "high",
+      "config_url": "https://developers.openai.com/api/docs/models/gpt-oss-20b",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "Harmony 兼容本地推理",
+      "family": "gpt-oss",
+      "id": "openai-gpt-oss-20b",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "gpt-oss-20b",
+      "official_url": "https://developers.openai.com/api/docs/models/gpt-oss-20b",
+      "open_weights": true,
+      "parameter": "Reasoning",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "Harmony 兼容本地推理",
+        "evidence_url": "https://developers.openai.com/api/docs/models/gpt-oss-20b",
+        "id": "openai-gpt-oss-20b-p1",
+        "model_id": "openai-gpt-oss-20b",
+        "parameter": "Reasoning",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "high"
+      },
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2025-08-05",
+      "score": null,
+      "stage": "stable",
+      "vendor": "OpenAI",
+      "version": "gpt-oss-20b",
+      "vision": false
+    },
+    {
+      "aliases": [
+        "openai/gpt-oss-120b"
+      ],
+      "audit": [],
+      "config": "high",
+      "config_url": "https://developers.openai.com/api/docs/models/gpt-oss-120b",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "Harmony 兼容本地推理",
+      "family": "gpt-oss",
+      "id": "openai-gpt-oss-120b",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "gpt-oss-120b",
+      "official_url": "https://developers.openai.com/api/docs/models/gpt-oss-120b",
+      "open_weights": true,
+      "parameter": "Reasoning",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "Harmony 兼容本地推理",
+        "evidence_url": "https://developers.openai.com/api/docs/models/gpt-oss-120b",
+        "id": "openai-gpt-oss-120b-p1",
+        "model_id": "openai-gpt-oss-120b",
+        "parameter": "Reasoning",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "high"
+      },
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2025-08-05",
+      "score": null,
+      "stage": "stable",
+      "vendor": "OpenAI",
+      "version": "gpt-oss-120b",
+      "vision": false
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "max",
+      "config_url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "/v1/messages",
+      "family": "Claude Fable",
+      "id": "anthropic-claude-fable-5-2",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Claude Fable 5.2",
+      "official_url": "https://platform.claude.com/docs/en/models/overview",
+      "open_weights": false,
+      "parameter": "output_config.effort",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "/v1/messages",
+        "evidence_url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+        "id": "anthropic-claude-fable-5-2-p1",
+        "model_id": "anthropic-claude-fable-5-2",
+        "parameter": "output_config.effort",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "max"
+      },
+      "profile_note": "启用 adaptive thinking；保留独立的输出预算和尝试次数。",
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-11-09",
+      "score": null,
+      "stage": "stable",
+      "vendor": "Anthropic",
+      "version": "claude-fable-5-2",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "max",
+      "config_url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "/v1/messages",
+      "family": "Claude Opus",
+      "id": "anthropic-claude-opus-5-5",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Claude Opus 5.5",
+      "official_url": "https://platform.claude.com/docs/en/models/overview",
+      "open_weights": false,
+      "parameter": "output_config.effort",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "/v1/messages",
+        "evidence_url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+        "id": "anthropic-claude-opus-5-5-p1",
+        "model_id": "anthropic-claude-opus-5-5",
+        "parameter": "output_config.effort",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "max"
+      },
+      "profile_note": "启用 adaptive thinking；保留独立的输出预算和尝试次数。",
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-09-22",
+      "score": null,
+      "stage": "stable",
+      "vendor": "Anthropic",
+      "version": "claude-opus-5-5",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "max",
+      "config_url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "/v1/messages",
+      "family": "Claude Sonnet",
+      "id": "anthropic-claude-sonnet-5-5",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Claude Sonnet 5.5",
+      "official_url": "https://platform.claude.com/docs/en/models/overview",
+      "open_weights": false,
+      "parameter": "output_config.effort",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "/v1/messages",
+        "evidence_url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+        "id": "anthropic-claude-sonnet-5-5-p1",
+        "model_id": "anthropic-claude-sonnet-5-5",
+        "parameter": "output_config.effort",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "max"
+      },
+      "profile_note": "启用 adaptive thinking；保留独立的输出预算和尝试次数。",
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-09-28",
+      "score": null,
+      "stage": "stable",
+      "vendor": "Anthropic",
+      "version": "claude-sonnet-5-5",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "max",
+      "config_url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "/v1/messages",
+      "family": "Claude Haiku",
+      "id": "anthropic-claude-haiku-5-5",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Claude Haiku 5.5",
+      "official_url": "https://platform.claude.com/docs/en/models/overview",
+      "open_weights": false,
+      "parameter": "output_config.effort",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "/v1/messages",
+        "evidence_url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+        "id": "anthropic-claude-haiku-5-5-p1",
+        "model_id": "anthropic-claude-haiku-5-5",
+        "parameter": "output_config.effort",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "max"
+      },
+      "profile_note": "启用 adaptive thinking；保留独立的输出预算和尝试次数。",
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-10-07",
+      "score": null,
+      "stage": "stable",
+      "vendor": "Anthropic",
+      "version": "claude-haiku-5-5",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "high",
+      "config_url": "https://aistudio.google.com/docs/thinking",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "Interactions API",
+      "family": "Gemini",
+      "id": "google-gemini-4-carbon",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Gemini 4 Carbon",
+      "official_url": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+      "open_weights": false,
+      "parameter": "thinking_level",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "Interactions API",
+        "evidence_url": "https://aistudio.google.com/docs/thinking",
+        "id": "google-gemini-4-carbon-p1",
+        "model_id": "google-gemini-4-carbon",
+        "parameter": "thinking_level",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "high"
+      },
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-11-10",
+      "score": null,
+      "stage": "stable",
+      "vendor": "Google",
+      "version": "gemini-4-carbon",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "xhigh",
+      "config_url": "https://aistudio.google.com/docs/thinking",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "Interactions API",
+      "family": "Gemini",
+      "id": "google-gemini-4-neon",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Gemini 4 Neon",
+      "official_url": "https://aistudio.google.com/docs/models/gemini-4-neon",
+      "open_weights": false,
+      "parameter": "thinking_level",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "Interactions API",
+        "evidence_url": "https://aistudio.google.com/docs/thinking",
+        "id": "google-gemini-4-neon-p1",
+        "model_id": "google-gemini-4-neon",
+        "parameter": "thinking_level",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "xhigh"
+      },
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-11-18",
+      "score": null,
+      "stage": "stable",
+      "vendor": "Google",
+      "version": "gemini-4-neon",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "xhigh",
+      "config_url": "https://aistudio.google.com/docs/thinking",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "Interactions API",
+      "family": "Gemini",
+      "id": "google-gemini-4-hydrogen",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Gemini 4 Hydrogen",
+      "official_url": "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
+      "open_weights": false,
+      "parameter": "thinking_level",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "Interactions API",
+        "evidence_url": "https://aistudio.google.com/docs/thinking",
+        "id": "google-gemini-4-hydrogen-p1",
+        "model_id": "google-gemini-4-hydrogen",
+        "parameter": "thinking_level",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "xhigh"
+      },
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-11-12",
+      "score": null,
+      "stage": "stable",
+      "vendor": "Google",
+      "version": "gemini-4-hydrogen",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "high",
+      "config_url": "https://aistudio.google.com/docs/thinking",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "Interactions API",
+      "family": "Gemini",
+      "id": "google-gemini-4-argon",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Gemini 4 Argon",
+      "official_url": "https://aistudio.google.com/docs/models/gemini-4-argon",
+      "open_weights": false,
+      "parameter": "thinking_level",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "Interactions API",
+        "evidence_url": "https://aistudio.google.com/docs/thinking",
+        "id": "google-gemini-4-argon-p1",
+        "model_id": "google-gemini-4-argon",
+        "parameter": "thinking_level",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "high"
+      },
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-10-13",
+      "score": null,
+      "stage": "stable",
+      "vendor": "Google",
+      "version": "gemini-4-argon",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "high",
+      "config_url": "https://aistudio.google.com/docs/thinking",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "Interactions API",
+      "family": "Gemini",
+      "id": "google-gemini-3-8-flash",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Gemini 3.8 Flash",
+      "official_url": "https://aistudio.google.com/docs/models/gemini-3.8-flash",
+      "open_weights": false,
+      "parameter": "thinking_level",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "Interactions API",
+        "evidence_url": "https://aistudio.google.com/docs/thinking",
+        "id": "google-gemini-3-8-flash-p1",
+        "model_id": "google-gemini-3-8-flash",
+        "parameter": "thinking_level",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "high"
+      },
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "Google",
+      "version": "gemini-3.8-flash",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "high",
+      "config_url": "https://aistudio.google.com/docs/thinking",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "Interactions API",
+      "family": "Gemini",
+      "id": "google-gemini-3-5-flash-lite",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Gemini 3.5 Flash-Lite",
+      "official_url": "https://aistudio.google.com/docs/models/gemini-3.5-flash-lite",
+      "open_weights": false,
+      "parameter": "thinking_level",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "Interactions API",
+        "evidence_url": "https://aistudio.google.com/docs/thinking",
+        "id": "google-gemini-3-5-flash-lite-p1",
+        "model_id": "google-gemini-3-5-flash-lite",
+        "parameter": "thinking_level",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "high"
+      },
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "Google",
+      "version": "gemini-3.5-flash-lite",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "google/gemma-4-E2B-it"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Gemma",
+      "id": "google-gemma-4-e2b-it",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Gemma 4 E2B IT",
+      "official_url": "https://huggingface.co/google/gemma-4-E2B-it",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "Google",
+      "version": "gemma-4-E2B-it",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "google/gemma-4-E4B-it"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Gemma",
+      "id": "google-gemma-4-e4b-it",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Gemma 4 E4B IT",
+      "official_url": "https://huggingface.co/google/gemma-4-E4B-it",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "Google",
+      "version": "gemma-4-E4B-it",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "google/gemma-4-12B-it"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Gemma",
+      "id": "google-gemma-4-12b-it",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Gemma 4 12B IT",
+      "official_url": "https://huggingface.co/google/gemma-4-12B-it",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": "2026-06-03",
+      "score": null,
+      "stage": "stable",
+      "vendor": "Google",
+      "version": "gemma-4-12B-it",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "google/gemma-4-26B-A4B-it"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Gemma",
+      "id": "google-gemma-4-26b-a4b-it",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Gemma 4 26B-A4B IT",
+      "official_url": "https://huggingface.co/google/gemma-4-26B-A4B-it",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "Google",
+      "version": "gemma-4-26B-A4B-it",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "google/gemma-4-31B-it"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Gemma",
+      "id": "google-gemma-4-31b-it",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Gemma 4 31B IT",
+      "official_url": "https://huggingface.co/google/gemma-4-31B-it",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "Google",
+      "version": "gemma-4-31B-it",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Muse Spark",
+      "id": "meta-muse-spark-1-3",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Muse Spark 1.3",
+      "official_url": "https://ai.meta.com/llama",
+      "open_weights": false,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": "2026-09-02",
+      "score": null,
+      "stage": "preview",
+      "vendor": "Meta",
+      "version": "Muse Spark 1.3",
+      "vision": null
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Muse Glimmer",
+      "id": "meta-muse-glimmer-30b",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Muse Glimmer 30B",
+      "official_url": "https://ai.meta.com/research/publications/muse-glimmer-30b-an-on-device-agentic-model",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": "2026-10-19",
+      "score": null,
+      "stage": "stable",
+      "vendor": "Meta",
+      "version": "Muse Glimmer 30B",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "meta-llama/Llama-4-Maverick-17B-128E-Instruct"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Llama 4",
+      "id": "meta-llama-4-maverick-17b-128e-instruct",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Llama 4 Maverick",
+      "official_url": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": "2025-04-05",
+      "score": null,
+      "stage": "stable",
+      "vendor": "Meta",
+      "version": "Llama-4-Maverick-17B-128E-Instruct",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "meta-llama/Llama-4-Scout-17B-16E-Instruct"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Llama 4",
+      "id": "meta-llama-4-scout-17b-16e-instruct",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Llama 4 Scout",
+      "official_url": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": "2025-04-05",
+      "score": null,
+      "stage": "stable",
+      "vendor": "Meta",
+      "version": "Llama-4-Scout-17B-16E-Instruct",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "high",
+      "config_url": "https://docs.mistral.ai/inference/conversations/reasoning",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "/v1/chat/completions",
+      "family": "Mistral Large",
+      "id": "mistral-mistral-large-4-0",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Mistral Large 4",
+      "official_url": "https://docs.mistral.ai/models/mistral-large-4-0",
+      "open_weights": true,
+      "parameter": "reasoning_effort",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "/v1/chat/completions",
+        "evidence_url": "https://docs.mistral.ai/inference/conversations/reasoning",
+        "id": "mistral-mistral-large-4-0-p1",
+        "model_id": "mistral-mistral-large-4-0",
+        "parameter": "reasoning_effort",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "high"
+      },
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-10-06",
+      "score": null,
+      "stage": "preview",
+      "vendor": "Mistral",
+      "version": "mistral-large-4-0",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Mistral Small",
+      "id": "mistral-mistral-small-2603",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Mistral Small 4",
+      "official_url": "https://docs.mistral.ai/models/mistral-small-4",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": "2026-03-16",
+      "score": null,
+      "stage": "stable",
+      "vendor": "Mistral",
+      "version": "mistral-small-2603",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "mistralai/Ministral-3-3B-Instruct-2512"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Ministral 3",
+      "id": "mistral-ministral-3-3b-instruct-2512",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Ministral 3 3B Instruct",
+      "official_url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "Mistral",
+      "version": "Ministral-3-3B-Instruct-2512",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "mistralai/Ministral-3-3B-Reasoning-2512"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Ministral 3",
+      "id": "mistral-ministral-3-3b-reasoning-2512",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Ministral 3 3B Reasoning",
+      "official_url": "https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "Mistral",
+      "version": "Ministral-3-3B-Reasoning-2512",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "mistralai/Ministral-3-8B-Instruct-2512"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Ministral 3",
+      "id": "mistral-ministral-3-8b-instruct-2512",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Ministral 3 8B Instruct",
+      "official_url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "Mistral",
+      "version": "Ministral-3-8B-Instruct-2512",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "mistralai/Ministral-3-8B-Reasoning-2512"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Ministral 3",
+      "id": "mistral-ministral-3-8b-reasoning-2512",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Ministral 3 8B Reasoning",
+      "official_url": "https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "Mistral",
+      "version": "Ministral-3-8B-Reasoning-2512",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "mistralai/Ministral-3-14B-Instruct-2512"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Ministral 3",
+      "id": "mistral-ministral-3-14b-instruct-2512",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Ministral 3 14B Instruct",
+      "official_url": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "Mistral",
+      "version": "Ministral-3-14B-Instruct-2512",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "mistralai/Ministral-3-14B-Reasoning-2512"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Ministral 3",
+      "id": "mistral-ministral-3-14b-reasoning-2512",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Ministral 3 14B Reasoning",
+      "official_url": "https://huggingface.co/mistralai/Ministral-3-14B-Reasoning-2512",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "Mistral",
+      "version": "Ministral-3-14B-Reasoning-2512",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "xhigh",
+      "config_url": "https://docs.x.ai/developers/models/grok-4.7",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "/v1/chat/completions",
+      "family": "Grok",
+      "id": "xai-grok-4-7",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Grok 4.7",
+      "official_url": "https://docs.x.ai/developers/models/grok-4.7",
+      "open_weights": false,
+      "parameter": "reasoning_effort",
+      "preview_rank": null,
+      "pricing": {
+        "as_of": "2026-12-04",
+        "currency": "USD",
+        "input": 2,
+        "output": 6,
+        "scope": "全球标准 API、未缓存文本，输入少于 200K tokens",
+        "source_url": "https://docs.x.ai/developers/models/grok-4.7",
+        "unit": "1M tokens"
+      },
+      "profile": {
+        "endpoint": "/v1/chat/completions",
+        "evidence_url": "https://docs.x.ai/developers/models/grok-4.7",
+        "id": "xai-grok-4-7-p1",
+        "model_id": "xai-grok-4-7",
+        "parameter": "reasoning_effort",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "xhigh"
+      },
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-09-21",
+      "score": null,
+      "stage": "stable",
+      "vendor": "xAI",
+      "version": "grok-4.7",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      ],
+      "audit": [],
+      "config": "max",
+      "config_url": "https://api-docs.deepseek.com/guides/thinking_mode/",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "/chat/completions",
+      "family": "DeepSeek V4",
+      "id": "deepseek-deepseek-v4-1-flash-1017",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "DeepSeek V4.1-Flash · 1017",
+      "official_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "open_weights": true,
+      "parameter": "reasoning_effort",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "/chat/completions",
+        "evidence_url": "https://api-docs.deepseek.com/guides/thinking_mode/",
+        "id": "deepseek-deepseek-v4-1-flash-1017-p1",
+        "model_id": "deepseek-deepseek-v4-1-flash-1017",
+        "parameter": "reasoning_effort",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "max"
+      },
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-10-17",
+      "score": null,
+      "stage": "stable",
+      "vendor": "DeepSeek",
+      "version": "DeepSeek-V4.1-Flash-1017",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "deepseek-ai/DeepSeek-V4-Pro-0813"
+      ],
+      "audit": [],
+      "config": "max",
+      "config_url": "https://api-docs.deepseek.com/guides/thinking_mode/",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "/chat/completions",
+      "family": "DeepSeek V4",
+      "id": "deepseek-deepseek-v4-pro-0813",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "DeepSeek V4-Pro · 0813",
+      "official_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813",
+      "open_weights": true,
+      "parameter": "reasoning_effort",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "/chat/completions",
+        "evidence_url": "https://api-docs.deepseek.com/guides/thinking_mode/",
+        "id": "deepseek-deepseek-v4-pro-0813-p1",
+        "model_id": "deepseek-deepseek-v4-pro-0813",
+        "parameter": "reasoning_effort",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "max"
+      },
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-08-13",
+      "score": null,
+      "stage": "stable",
+      "vendor": "DeepSeek",
+      "version": "DeepSeek-V4-Pro-0813",
+      "vision": false
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": "xhigh",
+      "config_url": "https://help.aliyun.com/zh/model-studio/qwen4-max",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "DashScope Chat Completions",
+      "family": "Qwen Max",
+      "id": "qwen-qwen4-max",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Qwen4-Max",
+      "official_url": "https://help.aliyun.com/zh/model-studio/qwen4-max",
+      "open_weights": false,
+      "parameter": "reasoning_effort",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "DashScope Chat Completions",
+        "evidence_url": "https://help.aliyun.com/zh/model-studio/qwen4-max",
+        "id": "qwen-qwen4-max-p1",
+        "model_id": "qwen-qwen4-max",
+        "parameter": "reasoning_effort",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "xhigh"
+      },
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-11-16",
+      "score": null,
+      "stage": "stable",
+      "vendor": "阿里 Qwen",
+      "version": "qwen4-max",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Qwen Max",
+      "id": "qwen-qwen4-max-preview",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Qwen4-Max Preview",
+      "official_url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "open_weights": false,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": "2026-11-11",
+      "score": null,
+      "stage": "archived",
+      "vendor": "阿里 Qwen",
+      "version": "qwen4-max-preview",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "Qwen/Qwen4-35B-A3B"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Qwen",
+      "id": "qwen-qwen4-35b-a3b",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Qwen4-35B-A3B",
+      "official_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": "2026-12-04",
+      "score": null,
+      "stage": "stable",
+      "vendor": "阿里 Qwen",
+      "version": "Qwen4-35B-A3B",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Qwen",
+      "id": "qwen-qwen3-8-max-2026-09-02",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Qwen3.8-Max · 0902",
+      "official_url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "open_weights": null,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "阿里 Qwen",
+      "version": "qwen3.8-max-2026-09-02",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Qwen",
+      "id": "qwen-qwen3-8-flash",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Qwen3.8-Flash",
+      "official_url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "open_weights": null,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "阿里 Qwen",
+      "version": "qwen3.8-flash",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Qwen",
+      "id": "qwen-qwen3-7-plus-2026-05-26",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Qwen3.7-Plus · 0526",
+      "official_url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "open_weights": null,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "阿里 Qwen",
+      "version": "qwen3.7-plus-2026-05-26",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Qwen",
+      "id": "qwen-qwen3-7-flash-2026-07-15",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Qwen3.7-Flash · 0715",
+      "official_url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "open_weights": null,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "阿里 Qwen",
+      "version": "qwen3.7-flash-2026-07-15",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Doubao Seed Pro",
+      "id": "bytedance-doubao-seed-2-1-pro-260915",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Doubao Seed 2.1 Pro · 260915",
+      "official_url": "https://docs.volcengine.com/docs/ark/model-list?lang=en",
+      "open_weights": false,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "字节豆包",
+      "version": "doubao-seed-2-1-pro-260915",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Doubao Seed Lite",
+      "id": "bytedance-doubao-seed-2-1-lite-260915",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Doubao Seed 2.1 Lite · 260915",
+      "official_url": "https://docs.volcengine.com/docs/ark/model-list?lang=en",
+      "open_weights": false,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "字节豆包",
+      "version": "doubao-seed-2-1-lite-260915",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Doubao Seed Turbo",
+      "id": "bytedance-doubao-seed-2-1-turbo-260628",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Doubao Seed 2.1 Turbo · 260628",
+      "official_url": "https://docs.volcengine.com/docs/ark/model-list?lang=en",
+      "open_weights": false,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "字节豆包",
+      "version": "doubao-seed-2-1-turbo-260628",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Doubao Seed Pro",
+      "id": "bytedance-doubao-seed-2-1-pro-260628",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Doubao Seed 2.1 Pro · 260628",
+      "official_url": "https://docs.volcengine.com/docs/ark/model-list?lang=en",
+      "open_weights": false,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "字节豆包",
+      "version": "doubao-seed-2-1-pro-260628",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Doubao Seed Lite",
+      "id": "bytedance-doubao-seed-2-0-lite-260428",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Doubao Seed 2.0 Lite · 260428",
+      "official_url": "https://docs.volcengine.com/docs/ark/model-list?lang=en",
+      "open_weights": false,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "字节豆包",
+      "version": "doubao-seed-2-0-lite-260428",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Doubao Seed Mini",
+      "id": "bytedance-doubao-seed-2-0-mini-260428",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Doubao Seed 2.0 Mini · 260428",
+      "official_url": "https://docs.volcengine.com/docs/ark/model-list?lang=en",
+      "open_weights": false,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "字节豆包",
+      "version": "doubao-seed-2-0-mini-260428",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "moonshotai/Kimi-K3.1-Pro"
+      ],
+      "audit": [],
+      "config": "max",
+      "config_url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "endpoint": "Kimi API",
+      "family": "Kimi",
+      "id": "moonshot-kimi-k3-1-pro",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Kimi K3.1 Pro",
+      "official_url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "open_weights": true,
+      "parameter": "reasoning_effort",
+      "preview_rank": null,
+      "profile": {
+        "endpoint": "Kimi API",
+        "evidence_url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+        "id": "moonshot-kimi-k3-1-pro-p1",
+        "model_id": "moonshot-kimi-k3-1-pro",
+        "parameter": "reasoning_effort",
+        "since": "2026-12-04",
+        "until": null,
+        "value": "max"
+      },
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家"
+      ],
+      "released": "2026-10-23",
+      "score": null,
+      "stage": "stable",
+      "vendor": "月之暗面 Kimi",
+      "version": "Kimi-K3.1-Pro",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "moonshotai/Kimi-K3"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "Kimi",
+      "id": "moonshot-kimi-k3",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "Kimi K3",
+      "official_url": "https://huggingface.co/moonshotai/Kimi-K3",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "月之暗面 Kimi",
+      "version": "Kimi-K3",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "GLM",
+      "id": "zai-glm-5-4",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "GLM-5.4",
+      "official_url": "https://z.ai/blog/glm-5.4",
+      "open_weights": null,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "智谱 GLM",
+      "version": "GLM-5.4",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "GLM",
+      "id": "zai-glm-5-3-flash",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "GLM-5.3-Flash",
+      "official_url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "智谱 GLM",
+      "version": "GLM-5.3-Flash",
+      "vision": true
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "GLM",
+      "id": "zai-glm-5-3",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "GLM-5.3",
+      "official_url": "https://huggingface.co/zai-org/GLM-5.3",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "智谱 GLM",
+      "version": "GLM-5.3",
+      "vision": false
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "MiniMax M",
+      "id": "minimax-minimax-m4",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "MiniMax M4",
+      "official_url": "https://code.minimax.io/tools/minimax-m4",
+      "open_weights": false,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": "2026-12-04",
+      "score": null,
+      "stage": "stable",
+      "vendor": "MiniMax",
+      "version": "MiniMax-M4",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "MiniMaxAI/MiniMax-M3.1-Flash"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "MiniMax M",
+      "id": "minimax-minimax-m3-1-flash",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "MiniMax M3.1 Flash",
+      "official_url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": "2026-10-19",
+      "score": null,
+      "stage": "stable",
+      "vendor": "MiniMax",
+      "version": "MiniMax-M3.1-Flash",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "MiniMaxAI/MiniMax-M3"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "MiniMax M",
+      "id": "minimax-minimax-m3",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "MiniMax M3",
+      "official_url": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": "2026-06-01",
+      "score": null,
+      "stage": "stable",
+      "vendor": "MiniMax",
+      "version": "MiniMax-M3",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "MiniMaxAI/MiniMax-M2.7"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "MiniMax M",
+      "id": "minimax-minimax-m2-7",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "MiniMax M2.7",
+      "official_url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "MiniMax",
+      "version": "MiniMax-M2.7",
+      "vision": false
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "ERNIE",
+      "id": "baidu-ernie-5-5-flash-preview",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "ERNIE 5.5 Flash Preview",
+      "official_url": "https://cloud.baidu.com/product/qianfan_home/model_3.html",
+      "open_weights": null,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "preview",
+      "vendor": "百度文心",
+      "version": "ERNIE-5.5-Flash-Preview",
+      "vision": null
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "ERNIE Light",
+      "id": "baidu-ernie-light-dt-1-0",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "ERNIE Light DT 1.0",
+      "official_url": "https://cloud.baidu.com/product/qianfan_home/model_3.html",
+      "open_weights": null,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "百度文心",
+      "version": "ERNIE-Light-DT-1.0",
+      "vision": null
+    },
+    {
+      "aliases": [],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "ERNIE",
+      "id": "baidu-ernie-5-1",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "ERNIE 5.1",
+      "official_url": "https://cloud.baidu.com/product/model.html",
+      "open_weights": null,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "百度文心",
+      "version": "ERNIE-5.1",
+      "vision": null
+    },
+    {
+      "aliases": [
+        "tencent/Hy4"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "混元",
+      "id": "tencent-hy4",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "混元 Hy4",
+      "official_url": "https://huggingface.co/tencent/Hy4",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": "2026-11-04",
+      "score": null,
+      "stage": "stable",
+      "vendor": "腾讯混元",
+      "version": "Hy4",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "tencent/Hy4-flash"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "混元",
+      "id": "tencent-hy4-flash",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "混元 Hy4-flash",
+      "official_url": "https://huggingface.co/tencent/Hy4-flash",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": "2026-11-16",
+      "score": null,
+      "stage": "stable",
+      "vendor": "腾讯混元",
+      "version": "Hy4-flash",
+      "vision": true
+    },
+    {
+      "aliases": [
+        "tencent/Hy3"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "混元",
+      "id": "tencent-hy3",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "混元 Hy3",
+      "official_url": "https://huggingface.co/tencent/Hy3",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": null,
+      "score": null,
+      "stage": "stable",
+      "vendor": "腾讯混元",
+      "version": "Hy3",
+      "vision": false
+    },
+    {
+      "aliases": [
+        "tencent/Hy3-preview"
+      ],
+      "audit": [],
+      "config": null,
+      "config_url": null,
+      "coverage": 0,
+      "dimensions": {
+        "chinese": {
+          "coverage": 0,
+          "score": null
+        },
+        "code": {
+          "coverage": 0,
+          "score": null
+        },
+        "context": {
+          "coverage": 0,
+          "score": null
+        },
+        "instruction": {
+          "coverage": 0,
+          "score": null
+        },
+        "reason": {
+          "coverage": 0,
+          "score": null
+        },
+        "tools": {
+          "coverage": 0,
+          "score": null
+        }
+      },
+      "family": "混元",
+      "id": "tencent-hy3-preview",
+      "institution_weights": {},
+      "items": {},
+      "latest_eval": null,
+      "missing": {
+        "algorithm": "待校准",
+        "delivery": "待校准",
+        "follow": "待校准",
+        "function": "待校准",
+        "ground": "待校准",
+        "long": "待校准",
+        "math": "待校准",
+        "preference": "待校准",
+        "repo": "待校准",
+        "science": "待校准",
+        "subject": "待校准",
+        "understanding": "待校准",
+        "workflow": "待校准"
+      },
+      "name": "混元 Hy3-preview",
+      "official_url": "https://huggingface.co/tencent/Hy3-preview",
+      "open_weights": true,
+      "preview_rank": null,
+      "profile": null,
+      "rank": null,
+      "reasons": [
+        "有效覆盖不足 70%",
+        "达标维度不足 5 项",
+        "知识与复杂推理维度未达标",
+        "独立评测实施机构不足 2 家",
+        "版本或最高档配置待核验"
+      ],
+      "released": "2026-04-23",
+      "score": null,
+      "stage": "preview",
+      "vendor": "腾讯混元",
+      "version": "Hy3-preview",
+      "vision": false
+    }
+  ],
+  "ready": false,
+  "source_counts": {},
+  "sources": [
+    {
+      "adapter": "epoch",
+      "credentials": false,
+      "endpoint": "https://epoch.ai/data/benchmark_data.zip",
+      "fields": [
+        "内部运行标识",
+        "原始型号",
+        "mean_score",
+        "运行开始时间",
+        "公开运行日志链接"
+      ],
+      "frequency_hours": 24,
+      "id": "epoch",
+      "license": "CC BY 4.0（Epoch AI 自测结果）",
+      "license_terms": "https://creativecommons.org/licenses/by/4.0/",
+      "license_url": "https://epoch.ai/benchmarks/use-this-data#licensing",
+      "limitations": "仅抽取 GPQA Diamond、FrontierMath Tiers 1–3 V2、MATH Level 5 自测文件。须审核运行日志、具体版本、协议和锚点才能入分。",
+      "method_url": "https://epoch.ai/benchmarks/about",
+      "name": "Epoch AI",
+      "operator": "Epoch AI",
+      "redistributable": true,
+      "score_approved": true,
+      "stale_after_days": 3,
+      "status": "参考数据",
+      "url": "https://epoch.ai/benchmarks/use-this-data"
+    },
+    {
+      "adapter": "arena",
+      "credentials": false,
+      "endpoint": "https://huggingface.co/api/datasets/lmarena-ai/leaderboard-dataset",
+      "fields": [
+        "原始型号",
+        "风格校正分",
+        "票数",
+        "分组",
+        "榜单发布日期",
+        "数据集修订"
+      ],
+      "frequency_hours": 24,
+      "id": "arena",
+      "license": "CC BY 4.0",
+      "license_terms": "https://creativecommons.org/licenses/by/4.0/",
+      "license_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/main/README.md",
+      "limitations": "选取文字、视觉风格校正榜 latest 的 overall 分组。榜单日期是发布日。数据没有逐运行参数及受测端点。",
+      "method_url": "https://arena.ai/blog/arena-leaderboard-dataset",
+      "name": "Arena",
+      "operator": "Arena",
+      "redistributable": true,
+      "score_approved": true,
+      "stale_after_days": 7,
+      "status": "参考数据",
+      "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+    },
+    {
+      "adapter": "openrouter",
+      "credentials": false,
+      "endpoint": "https://openrouter.ai/api/v1/models",
+      "fields": [
+        "候选模型标识",
+        "模型页链接"
+      ],
+      "frequency_hours": 24,
+      "id": "openrouter",
+      "license": "仅引用公开模型标识及详情页网址",
+      "license_url": "https://openrouter.ai/terms",
+      "limitations": "仅为文字输入输出模型提供可核对的目录入口。平台托管名、模型发布日期、开放权重和最高档以原厂核验为准。",
+      "method_url": "https://openrouter.ai/docs/guides/overview/models",
+      "name": "OpenRouter",
+      "operator": "OpenRouter",
+      "redistributable": false,
+      "score_approved": false,
+      "stale_after_days": 3,
+      "status": "发现候选",
+      "url": "https://openrouter.ai/models"
+    },
+    {
+      "adapter": null,
+      "credentials": false,
+      "fields": [
+        "原站入口"
+      ],
+      "frequency_hours": 0,
+      "id": "opencompass",
+      "license": "逐榜核对授权",
+      "license_url": "https://opencompass.org.cn/",
+      "limitations": "登记具体评测版本、实施机构、推理参数与单榜数据授权后接入。",
+      "method_url": "https://opencompass.org.cn/",
+      "name": "OpenCompass 司南",
+      "operator": "OpenCompass",
+      "redistributable": false,
+      "score_approved": false,
+      "stale_after_days": 0,
+      "status": "待审核",
+      "url": "https://rank.opencompass.org.cn/leaderboard-llm-v2"
+    },
+    {
+      "adapter": null,
+      "credentials": true,
+      "fields": [
+        "原站入口"
+      ],
+      "frequency_hours": 0,
+      "id": "artificial-analysis",
+      "license": "再分发须获授权",
+      "license_url": "https://artificialanalysis.ai/data-api",
+      "limitations": "仅提供来源入口。综合指数不能充当独立槽位。",
+      "method_url": "https://artificialanalysis.ai/data-api/docs",
+      "name": "Artificial Analysis",
+      "operator": "Artificial Analysis",
+      "redistributable": false,
+      "score_approved": false,
+      "stale_after_days": 0,
+      "status": "待授权",
+      "url": "https://artificialanalysis.ai/data-api"
+    },
+    {
+      "adapter": null,
+      "credentials": false,
+      "fields": [
+        "原站入口"
+      ],
+      "frequency_hours": 0,
+      "id": "swe-pro",
+      "license": "成绩再分发待审核",
+      "license_url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+      "limitations": "V2 使用修订后的任务和隔离评测环境。旧版及 Verified 成绩另属不同协议。",
+      "method_url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+      "name": "SWE-bench Pro V2",
+      "operator": "Scale AI / Reflection",
+      "redistributable": false,
+      "score_approved": false,
+      "stale_after_days": 0,
+      "status": "待审核",
+      "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+    }
+  ],
+  "unresolved": [],
+  "vendors": [
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "Meta",
+    "Mistral",
+    "xAI",
+    "DeepSeek",
+    "阿里 Qwen",
+    "字节豆包",
+    "月之暗面 Kimi",
+    "智谱 GLM",
+    "MiniMax",
+    "百度文心",
+    "腾讯混元"
+  ]
+}
